@@ -622,8 +622,8 @@ catalogs:
       specifier: 1.15.3
       version: 1.15.3
     marked:
-      specifier: 16.4.1
-      version: 16.4.1
+      specifier: 17.0.0
+      version: 17.0.0
     micromustache:
       specifier: 8.0.3
       version: 8.0.3
@@ -1193,7 +1193,7 @@ importers:
         version: 4.17.21
       marked:
         specifier: 'catalog:'
-        version: 16.4.1
+        version: 17.0.0
       micromustache:
         specifier: 'catalog:'
         version: 8.0.3
@@ -1753,7 +1753,7 @@ importers:
         version: 1.15.3(mapbox-gl@1.13.3)
       marked:
         specifier: 'catalog:'
-        version: 16.4.1
+        version: 17.0.0
       micromustache:
         specifier: 'catalog:'
         version: 8.0.3
@@ -10078,8 +10078,8 @@ packages:
     resolution: {integrity: sha512-TchMembfxfNVpHkbtriWltGWc+m3xszaRD0CZup7GFFhzIgQqxIfn3eGj1yZpfuflzPvfkt611B2Q/Bsk1YnGg==}
     hasBin: true
 
-  marked@16.4.1:
-    resolution: {integrity: sha512-ntROs7RaN3EvWfy3EZi14H4YxmT6A5YvywfhO+0pm+cH/dnSQRmdAmoFIc3B9aiwTehyk7pESH4ofyBY+V5hZg==}
+  marked@17.0.0:
+    resolution: {integrity: sha512-KkDYEWEEiYJw/KC+DVm1zzlpMQSMIu6YRltkcCvwheCp8HWPXCk9JwOmHJKBlGfzcpzcIt6x3sMnTsRm/51oDg==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -22071,7 +22071,7 @@ snapshots:
       mdurl: 1.0.1
       uc.micro: 1.0.6
 
-  marked@16.4.1: {}
+  marked@17.0.0: {}
 
   math-intrinsics@1.1.0: {}
 
