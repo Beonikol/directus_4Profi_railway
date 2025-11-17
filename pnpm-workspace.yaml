@@ -195,7 +195,7 @@ catalog:
   inquirer: 12.11.0
   ioredis: 5.8.2
   ip-matching: 2.1.2
-  isolated-vm: 5.0.3
+  isolated-vm: 6.0.2
   joi: 18.0.1
   js-yaml: 4.1.0
   js2xmlparser: 5.0.0
